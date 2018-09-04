@@ -2,7 +2,7 @@
 
 # VHDCI Carrier Overview 
 
-This carrier is an adapter to allow 8 [EEM](https://github.com/m-labs/sinara/wiki/EEM) to be driven from 2 VDHCI connectors. 
+This carrier is an adapter to allow 8 [EEM](https://github.com/sinara-hw/meta/wiki/EEM) to be driven from 2 VDHCI connectors. 
 
 ## ARTIQ PCBs with VHDCI 
 
@@ -14,7 +14,7 @@ This carrier is an adapter to allow 8 [EEM](https://github.com/m-labs/sinara/wik
 
 ## VHDCI Carrier Specification
 
-The design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_VHDCI_breakout).
+The design files are located [here](https://github.com/sinara-hw/VHDCI_Carrier).
 This carrier is compatible with Sinara [EEM](https://github.com/sinara-hw/meta/wiki/EEM) peripherals.
 
 Front panel connections:
