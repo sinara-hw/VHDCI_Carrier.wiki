@@ -8,14 +8,14 @@ This carrier is an adapter to allow 8 [EEM](https://github.com/m-labs/sinara/wik
 
 * __KC705__ and __[FMC-DIO-32ch-LVDS-a](https://www.ohwr.org/projects/fmc-dio-32chlvdsa/wiki)__ plus a VHDCI cable (no integrated termination).
 
-* __[PCB_Metlino](Metlino)__ serves as the ARTIQ Core Device in uTCA crates. Metlino has a pair of VHDCI connectors on its front panel that are driven directly by the Metlino FPGA (low latency).
+* __[PCB_Metlino](https://github.com/sinara-hw/Metlino/wiki)__ serves as the ARTIQ Core Device in uTCA crates. Metlino has a pair of VHDCI connectors on its front panel that are driven directly by the Metlino FPGA (low latency).
 
-* __[PCB_Sayma_AMC](Sayma)__ has an LPC FMC connector and can control four EEMs via FMC-DIO-32ch-LVDS-a, a VHDCI cable and VHDCI-Carrier.
+* __[PCB_Sayma_AMC](https://github.com/sinara-hw/meta/wiki/Sayma)__ has an LPC FMC connector and can control four EEMs via FMC-DIO-32ch-LVDS-a, a VHDCI cable and VHDCI-Carrier.
 
 ## VHDCI Carrier Specification
 
 The design files are located [here](https://github.com/m-labs/sinara/tree/master/ARTIQ_ALTIUM/Kasli/3U/PCB_3U_VHDCI_breakout).
-This carrier is compatible with Sinara [EEM](https://github.com/m-labs/sinara/wiki/EEM) peripherals.
+This carrier is compatible with Sinara [EEM](https://github.com/sinara-hw/meta/wiki/EEM) peripherals.
 
 Front panel connections:
 * Two VHDCI connectors, each routed to 4 extension headers.
@@ -26,5 +26,4 @@ Rear connections:
 * The 96 pin DIN connector can be mounted optionally to supply 12V.
 
 Internal connections:
-* 8 IDC connectors for [EEM](https://github.com/m-labs/sinara/wiki/EEM)
-
+* 8 IDC connectors for [EEM](https://github.com/sinara-hw/meta/wiki/EEM)
