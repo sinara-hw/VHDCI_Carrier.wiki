@@ -1,4 +1,4 @@
-[![VHDCI-Carrier v1.1 top](https://raw.githubusercontent.com/wiki/sinara-hw/sinara/images/VHDCI-Carrier_v1.1_top.jpg)](https://raw.githubusercontent.com/wiki/sinara-hw/sinara/images/VHDCI-Carrier_v1.1_top.jpg)
+![VHDCI-Carrier v1.1 top](VHDCI_Carrier_v1.1_top_small.jpg)
 
 # VHDCI Carrier Overview 
 
