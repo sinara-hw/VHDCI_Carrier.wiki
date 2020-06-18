@@ -1,8 +1,12 @@
-![VHDCI-Carrier v1.1 top](VHDCI_Carrier_v1.1_top_small.jpg)
+# VHDCI Carrier 
 
-# VHDCI Carrier Overview 
+Design files (schematics, PCB layouts, BOMs) can be found at [VHDCI_Carrier/releases](https://github.com/sinara-hw/VHDCI_Carrier/releases).
+
+## Overview 
 
 This carrier is an adapter to allow 8 [EEM](https://github.com/sinara-hw/meta/wiki/EEM) to be driven from 2 VDHCI connectors. 
+
+![VHDCI-Carrier v1.1 top](VHDCI_Carrier_v1.1_top_small.jpg)
 
 ## ARTIQ PCBs with VHDCI 
 
